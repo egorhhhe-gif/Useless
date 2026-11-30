@@ -1,0 +1,12 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "user.ai-autodeco",
+	"name": "AI AutoDeco",
+	"developer": "You",
+	"description": "ЭТОТ КОД ДЛЯ ФАЙЛА mod.json"
+}
